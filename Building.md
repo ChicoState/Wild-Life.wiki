@@ -21,7 +21,7 @@ For production hosting, it is recommended to build then run the compiled binary.
 
 # Vue
 
-The Vue project is located in the subdirectory `client` directory of the repository.
+The Vue project is located in the `/client` directory of the repository.
 
 ### Development
 Vite provides a live editing interface for Vue 3, it can be accessed by running the 'dev' command defined in `client/package.json`.
