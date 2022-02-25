@@ -14,7 +14,7 @@ Now you are generally setup for the Go portion.
 
 ## Go setup
 
-Install [Go](https://go.dev) and [Gin](https://github.com/gin-gonic/gin) if you haven't.  The following assumes you already have.
+Install [Go](https://go.dev) and [Chi](https://github.com/go-chi/chi) if you haven't.  The following assumes you already have.
 
 We'll start by installing the [GORM](https://gorm.io/index.html) module:
 
