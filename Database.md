@@ -47,4 +47,4 @@ This code relies on a .env file loaded at start up.  There are several flags you
 |----------------|-------------------------|-----------------------------------------------------|
 |TEST_USER_AR    |add, remove, all, or none|Tests add and/or removal of user                     |
 |TEST_USER_AR_WEB|add, remove, all, or none|Tests add and/or removal of user through a controller|
-|Migrate         |true or false            |Migrates the database from GORM                      |
+|MIGRATE         |true or false            |Migrates the database from GORM                      |
