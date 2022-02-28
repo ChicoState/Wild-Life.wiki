@@ -2,6 +2,8 @@
 
 ## Setup
 
+GoCV branch required
+
 Install OpenCV or follow [GoCV](https://gocv.io/computer-vision/)'s instructions for installation.
 
 One thing to note is that I had to go into ```$GOPATH/pkg/mod/gocv.io/x/gocv``` to ```make install```.
