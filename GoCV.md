@@ -17,3 +17,5 @@ After installation, there is a .env file that you can enable to test GoCV.  The 
 ## Location
 
 The files are located in ```internal/opencv```.
+
+[OpenCV classifier training](https://docs.opencv.org/3.4/dc/d88/tutorial_traincascade.html)
