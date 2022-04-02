@@ -1,4 +1,4 @@
-#Installation 
+# Installation 
 
 You may need bazel, swig, and protoc before beginning. Then, install the TensorFlow C library. Lastly, install the TensorFlow Go API. Easy as 1, 2, 3 (not really). 
 
