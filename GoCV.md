@@ -19,3 +19,9 @@ After installation, there is a .env file that you can enable to test GoCV.  The 
 ## Location
 
 The files are located in ```internal/opencv```.
+
+## CNN Algorithm
+
+We used [YOLOv5s6](https://github.com/ultralytics/yolov5) to create our network model and exported that to an ONNX.  The ONNX file is then placed into a folder called "assets" in the working directory.
+
+We chose YOLOv5s6 since it has a lot of documentation and s is the largest file size Github would allow us to push.
